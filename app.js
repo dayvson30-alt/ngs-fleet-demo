@@ -7,6 +7,10 @@ const CONFIG = {
     { key: "plan2_t", desc: "plan2_d", price: 85, popular: true },
     { key: "plan3_t", desc: "plan3_d", price: 120 }
   ],
+  // Extras da página de frotas (fora da calculadora): faróis de caminhões $120/par (28/11/2026).
+  fleetExtras: [
+    { key: "fl_hl_t", desc: "fl_hl_d", price: 120, unit: "plan_pair", noFrom: true }
+  ],
   // Desconto por volume: [mínimo de veículos, %]
   volumeDiscounts: [[50, 20], [25, 15], [10, 10], [5, 5]],
   // Páginas extras: price null = "sob consulta" até a NGS passar o valor.
@@ -15,7 +19,9 @@ const CONFIG = {
       services: [
         { key: "pc_p1_t", desc: "pc_p1_d", price: 55 },
         { key: "pc_p2_t", desc: "pc_p2_d", price: 75, popular: true },
-        { key: "pc_p3_t", desc: "pc_p3_d", price: null }
+        { key: "pc_p3_t", desc: "pc_p3_d", price: null },
+        // Recuperação de faróis: $90 o par (valor passado pelo Felipe em 28/11/2026).
+        { key: "pc_p4_t", desc: "pc_p4_d", price: 90, unit: "plan_pair", noFrom: true }
       ],
       greet: { en: "Hi NGS! I'd like to book a wash for my car.", pt: "Olá NGS! Quero agendar a lavagem do meu carro.", es: "¡Hola NGS! Quiero agendar el lavado de mi carro." }
     },
@@ -30,7 +36,9 @@ const CONFIG = {
     vans: {
       services: [
         { key: "vn_p1_t", desc: "vn_p1_d", price: 65 },
-        { key: "vn_p2_t", desc: "vn_p2_d", price: 85, popular: true }
+        { key: "vn_p2_t", desc: "vn_p2_d", price: 85, popular: true },
+        // Recuperação de faróis: picapes e vans $100/par (28/11/2026).
+        { key: "vn_p3_t", desc: "vn_p3_d", price: 100, unit: "plan_pair", noFrom: true }
       ],
       greet: { en: "Hi NGS! I'd like a quote for my pickup/van.", pt: "Olá NGS! Quero um orçamento para minha picape/van.", es: "¡Hola NGS! Quiero una cotización para mi camioneta/van." }
     }
@@ -91,14 +99,16 @@ function greeting() {
 /* ---------- Plans & calculator ---------- */
 function priceHtml(s) {
   if (s.price == null) return `<div class="price price-ask">${t("plan_ask")}</div>`;
-  return `<div class="price"><span class="from">${t("plan_from")}</span> $${s.price}<small>${t("plan_unit")}</small></div>`;
+  const from = s.noFrom ? "" : `<span class="from">${t("plan_from")}</span> `;
+  return `<div class="price">${from}$${s.price}<small>${t(s.unit || "plan_unit")}</small></div>`;
 }
 
 function renderPlans() {
   const grid = $("#plansGrid");
   if (!grid) return;
-  const services = pageServices();
+  const services = PAGE_CFG ? pageServices() : [...pageServices(), ...CONFIG.fleetExtras];
   grid.classList.toggle("two", services.length === 2);
+  grid.classList.toggle("four", services.length === 4);
   grid.innerHTML = services.map((s) => `
     <article class="card plan${s.popular ? " pop" : ""}">
       ${s.popular ? `<span class="badge">${t("plan_pop")}</span>` : ""}

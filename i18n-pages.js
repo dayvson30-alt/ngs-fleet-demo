@@ -22,7 +22,8 @@
       pc_plans_kicker: "Packages", pc_plans_title: "Choose your clean.",
       pc_p1_t: "Exterior", pc_p1_d: "Shampoo and wax wash, silicone conditioning on bumper plastics and rubber, wheels, tire shine and glass cleaning.",
       pc_p2_t: "Complete", pc_p2_d: "Everything in Exterior plus carpet vacuum, dash and door panels cleaned and conditioned with silicone, glass and seats.",
-      pc_p3_t: "Build your package", pc_p3_d: "Start with the Exterior and add only what you need: vacuum, seats, headliner, headlights.",
+      pc_p3_t: "Build your package", pc_p3_d: "Start with the Exterior and add only what you need: vacuum, seats, headliner.",
+      pc_p4_t: "Headlight restoration", pc_p4_d: "Yellow, foggy headlights made clear again. Better night visibility and a newer look, done where your car is parked.", plan_pair: "/pair",
       pc_final_title: "Book your car wash.", pc_final_sub: "Send your name, car and ZIP code. We reply on WhatsApp with the price and the next open time.",
 
       pm_kicker: "Premium detailing · Orlando & Central Florida",
@@ -52,6 +53,9 @@
       vn_plans_kicker: "Services", vn_plans_title: "Two ways to clean it.",
       vn_p1_t: "Pickup & Van Exterior", vn_p1_d: "Shampoo and wax wash, silicone conditioning on bumper plastics and rubber, wheels, tire shine and glass cleaning.",
       vn_p2_t: "Pickup & Van Complete", vn_p2_d: "Everything in Exterior plus carpet vacuum, dash and door panels cleaned and conditioned with silicone, glass and seats.",
+      vn_p3_t: "Headlight restoration", vn_p3_d: "Yellow, foggy headlights on your pickup or van made clear again. Better night visibility and a cleaner look, done where the vehicle is parked.",
+      fl_hl_t: "Headlight restoration · trucks", fl_hl_d: "Yellow, foggy headlights on semi trucks and heavy trucks made clear again. Better night visibility and safer driving, done at your yard. Price per pair: trucks with 4 headlights are two pairs.",
+      hl_kicker: "Headlight restoration", hl_title: "Before and after.", hl_before: "Before", hl_after: "After",
       vn_final_title: "Get your pickup or van cleaned.", vn_final_sub: "Send your name, vehicle and ZIP code. We reply on WhatsApp with the price and the next open time."
     },
     pt: {
@@ -74,7 +78,8 @@
       pc_plans_kicker: "Pacotes", pc_plans_title: "Escolha a sua lavagem.",
       pc_p1_t: "Exterior", pc_p1_d: "Lavagem com shampoo e cera, silicone para hidratar plásticos e borrachas dos para-choques, rodas, pretinho nos pneus e limpeza dos vidros.",
       pc_p2_t: "Completa", pc_p2_d: "Tudo do Exterior + aspiração do carpete, limpeza e hidratação do painel e das portas com silicone, vidros e bancos.",
-      pc_p3_t: "Monte o seu pacote", pc_p3_d: "Comece pelo Exterior e some só o que precisar: aspiração, bancos, teto, faróis.",
+      pc_p3_t: "Monte o seu pacote", pc_p3_d: "Comece pelo Exterior e some só o que precisar: aspiração, bancos, teto.",
+      pc_p4_t: "Recuperação de faróis", pc_p4_d: "Faróis amarelados e opacos voltam a ficar transparentes. Mais visibilidade à noite e visual de carro mais novo, feito onde o carro está estacionado.", plan_pair: "/par",
       pc_final_title: "Agende a lavagem do seu carro.", pc_final_sub: "Mande seu nome, o carro e o ZIP code. Respondemos no WhatsApp com o preço e o próximo horário livre.",
 
       pm_kicker: "Detalhamento premium · Orlando e Central Florida",
@@ -104,6 +109,9 @@
       vn_plans_kicker: "Serviços", vn_plans_title: "Duas formas de deixar limpo.",
       vn_p1_t: "Picape e Van Exterior", vn_p1_d: "Lavagem com shampoo e cera, silicone para hidratar plásticos e borrachas dos para-choques, rodas, pretinho nos pneus e limpeza dos vidros.",
       vn_p2_t: "Picape e Van Completa", vn_p2_d: "Tudo do Exterior + aspiração do carpete, limpeza e hidratação do painel e das portas com silicone, vidros e bancos.",
+      vn_p3_t: "Recuperação de faróis", vn_p3_d: "Faróis amarelados e opacos da sua picape ou van voltam a ficar transparentes. Mais visibilidade à noite e visual mais limpo, feito onde o veículo está estacionado.",
+      fl_hl_t: "Recuperação de faróis · caminhões", fl_hl_d: "Faróis amarelados e opacos de caminhões voltam a ficar transparentes. Mais visibilidade à noite e mais segurança na estrada, feito no seu pátio. Preço por par: caminhão com 4 faróis são dois pares.",
+      hl_kicker: "Recuperação de faróis", hl_title: "Antes e depois.", hl_before: "Antes", hl_after: "Depois",
       vn_final_title: "Deixe sua picape ou van limpa.", vn_final_sub: "Mande seu nome, o veículo e o ZIP code. Respondemos no WhatsApp com o preço e o próximo horário livre."
     },
     es: {
@@ -126,7 +134,8 @@
       pc_plans_kicker: "Paquetes", pc_plans_title: "Elige tu lavado.",
       pc_p1_t: "Exterior", pc_p1_d: "Lavado con shampoo y cera, silicona para hidratar plásticos y gomas de los parachoques, rines, abrillantador de llantas y limpieza de vidrios.",
       pc_p2_t: "Completo", pc_p2_d: "Todo lo del Exterior + aspirado de alfombra, limpieza e hidratación del tablero y puertas con silicona, vidrios y asientos.",
-      pc_p3_t: "Arma tu paquete", pc_p3_d: "Empieza con el Exterior y agrega solo lo que necesitas: aspirado, asientos, techo, faros.",
+      pc_p3_t: "Arma tu paquete", pc_p3_d: "Empieza con el Exterior y agrega solo lo que necesitas: aspirado, asientos, techo.",
+      pc_p4_t: "Restauración de faros", pc_p4_d: "Faros amarillentos y opacos vuelven a verse transparentes. Mejor visibilidad de noche y un aspecto más nuevo, donde está estacionado tu auto.", plan_pair: "/par",
       pc_final_title: "Agenda el lavado de tu auto.", pc_final_sub: "Envía tu nombre, el auto y el código postal. Respondemos por WhatsApp con el precio y el próximo horario libre.",
 
       pm_kicker: "Detallado premium · Orlando y Central Florida",
@@ -156,6 +165,9 @@
       vn_plans_kicker: "Servicios", vn_plans_title: "Dos formas de dejarla limpia.",
       vn_p1_t: "Pickup y Van Exterior", vn_p1_d: "Lavado con shampoo y cera, silicona para hidratar plásticos y gomas de los parachoques, rines, abrillantador de llantas y limpieza de vidrios.",
       vn_p2_t: "Pickup y Van Completo", vn_p2_d: "Todo lo del Exterior + aspirado de alfombra, limpieza e hidratación del tablero y puertas con silicona, vidrios y asientos.",
+      vn_p3_t: "Restauración de faros", vn_p3_d: "Faros amarillentos y opacos de tu pickup o van vuelven a verse transparentes. Mejor visibilidad de noche y un aspecto más limpio, donde está estacionado el vehículo.",
+      fl_hl_t: "Restauración de faros · camiones", fl_hl_d: "Faros amarillentos y opacos de camiones vuelven a verse transparentes. Mejor visibilidad de noche y más seguridad en la carretera, en tu patio. Precio por par: camiones con 4 faros son dos pares.",
+      hl_kicker: "Restauración de faros", hl_title: "Antes y después.", hl_before: "Antes", hl_after: "Después",
       vn_final_title: "Deja tu pickup o van limpia.", vn_final_sub: "Envía tu nombre, el vehículo y el código postal. Respondemos por WhatsApp con el precio y el próximo horario libre."
     }
   };
